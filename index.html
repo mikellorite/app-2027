@@ -14,43 +14,19 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/180.png">
 <link rel="icon" href="icons/192.png">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-<main>
-<h1>2027</h1>
-<section id="setup" hidden>
-<p>Conecta este dispositivo con tu repositorio privado. Solo se hace una vez.</p>
-<ol>
-<li><a href="https://github.com/settings/personal-access-tokens/new?name=app-2027&expires_in=366&contents=write" target="_blank" rel="noopener">Crea una clave en GitHub</a>, con la sesión de <b>mikellorite</b>.</li>
-<li>En «Repository access», elige «Only select repositories» y marca solo <b>app-2027-datos</b>.</li>
-<li>En «Permissions», comprueba que «Contents» está en «Read and write».</li>
-<li>Pulsa «Generate token», copia la clave y pégala aquí.</li>
-</ol>
-<form id="form">
-<label for="key">Clave de GitHub</label>
-<input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="github_pat_…" required>
-<button class="btn main">Conectar</button>
-</form>
-</section>
-<section id="test" hidden>
-<div id="map">
-<svg viewBox="0 0 100 98" fill="none" aria-hidden="true"><path id="lpc" d="M37 46 L29 60"/><path id="liphone" d="M63 46 L71 60"/></svg>
-<button class="n" id="go" disabled><b class="t">Pulsa</b><span id="here"></span></button>
-<div class="n" id="pc"><b class="t">PC</b><span>Sin pulsar</span></div>
-<div class="n" id="iphone"><b class="t">iPhone</b><span>Sin pulsar</span></div>
-</div>
-</section>
-<p id="msg" role="status"></p>
-<section id="steps" hidden>
-<ol>
-<li id="s1"><i></i><span>Pulsa el botón en el PC</span></li>
-<li id="s2"><i></i><span>En el iPhone, el PC ya debe salir encendido. Pulsa el botón</span></li>
-<li id="s3"><i></i><span>Vuelve al PC: el iPhone debe salir encendido. Pulsa otra vez</span></li>
-</ol>
-<div class="row"><button class="btn main" id="inst" hidden>Instalar en este PC</button><button class="btn" id="out">Desconectar este dispositivo</button></div>
-</section>
-</main>
-<script src="app.js"></script>
+<header id="top" hidden>
+<button id="sync" class="chip" title="Ajustes y copia">…</button>
+<button id="hide" class="chip" aria-pressed="false">Ocultar</button>
+</header>
+<main id="view"></main>
+<nav id="nav" hidden>
+<button data-v="map">Mapa</button><button data-v="week">Semana</button><button data-v="year">Mi año</button>
+</nav>
+<dialog id="dlg"></dialog>
+<script src="data.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
