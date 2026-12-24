@@ -1,0 +1,2 @@
+{"name":"2027","short_name":"2027","lang":"es","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#050817","theme_color":"#0a1038",
+"icons":[{"src":"icons/192.png","sizes":"192x192","type":"image/png"},{"src":"icons/512.png","sizes":"512x512","type":"image/png"},{"src":"icons/mask.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
